@@ -128,11 +128,11 @@
     count() { tone("square", 660, ac.currentTime, 0.18, 0.22, sfxGain); },
     go() { tone("square", 1320, ac.currentTime, 0.5, 0.22, sfxGain); },
     goal() { seq(["C6", "D6", "E6", "G6", null, "E6", "G6", "C7"], 0.09, "square", 0.22); },
-    win() { seq(["G5", "C6", "E6", "G6", null, "E6", "G6", null, null, "A6", "A6", "A6", "B6", "C7"], 0.1, "square", 0.22); },
+    win() { seq(["C6", "G5", "C6", "E6", "G6", null, "F6", "A6", "G6", null, "E6", "D6", "C6"], 0.09, "square", 0.22); },
     lose() { seq(["G5", "E5", "C5", null, "D5", "B4", "G4"], 0.14, "triangle", 0.4); },
     select() { tone("square", 880, ac.currentTime, 0.07, 0.18, sfxGain, 1320); },
     cursor() { tone("square", 660, ac.currentTime, 0.03, 0.12, sfxGain); },
-    pause() { seq(["E6", "C6", "E6", "C6"], 0.07, "square", 0.18); },
+    pause() { seq(["G6", null, "D7"], 0.06, "square", 0.18); },
     talk() { tone("square", 900 + Math.random() * 200, ac.currentTime, 0.02, 0.06, sfxGain); },
     firework() {
       const t = ac.currentTime;
